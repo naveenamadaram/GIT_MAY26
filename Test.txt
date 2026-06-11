@@ -1,4 +1,10 @@
+<<<<<<< HEAD
 I am master
 login
 payment
 
+=======
+I am master 
+payment
+google pay
+>>>>>>> c0245d1 (google pay)
